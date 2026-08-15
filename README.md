@@ -1,16 +1,27 @@
-## Hi there 👋
+aditya@github ~ $ whoami
 
-<!--
-**aditundlaverma-rgb/aditundlaverma-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I'm Aditya Verma
 
-Here are some ideas to get you started:
+BTech Student | Frontend Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+aditya@github ~ $ ./skills.sh
+
+HTML        ██████████░░
+CSS         ██████████░░
+JavaScript  ████████░░░░
+React       ██████░░░░░░
+Java        ██████░░░░░░
+MongoDB     █████░░░░░░░
+
+aditya@github ~ $ ./projects.sh
+
+🚀 Zero Knowledge Identifier
+🌐 Front End Web Projects
+⚙️ Full Stack Projects
+
+aditya@github ~ $ ./currently-learning.sh
+
+→ React
+→ Node.js
+→ MongoDB
+→ Full Stack Development
