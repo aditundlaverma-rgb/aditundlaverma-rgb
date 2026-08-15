@@ -1,4 +1,4 @@
-aditya@github ~ $ whoami
+
 
 👋 Hi, I'm Aditya Verma
 
